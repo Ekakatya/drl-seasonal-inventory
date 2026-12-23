@@ -1,0 +1,8 @@
+Season 7/3, p=4, l=3, 100,000 simulated periods (seed 11).
+
+Policy                         exact cost  simulated  fill rate
+Naive seasonal base-stock          12.137     12.140      66.5%
+Lead-time-aware base-stock          4.881      4.897      87.8%
+Optimal policy                      4.538      4.544      88.9%
+
+Environment: 4.869 per period  vs. exact: 4.881

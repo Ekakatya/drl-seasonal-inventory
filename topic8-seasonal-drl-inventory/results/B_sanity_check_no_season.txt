@@ -1,0 +1,2 @@
+p = 4, l = 2: 8 identical phases 4.3953  vs. stationary 4.3953
+p = 9, l = 3: 8 identical phases 6.5314  vs. stationary 6.5314

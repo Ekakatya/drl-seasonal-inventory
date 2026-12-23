@@ -1,0 +1,9 @@
+Gap to the exact optimum in %, lead time l = 4, penalty p = 4 (coarse-to-fine parameter search).
+Columns as in B_seasonal_gaps_12_settings.txt; the phase-tuned rule is not computed here.
+
+ swing  p  l  optimum |  static  st.cap   naive  nv.cap   LT-aw  LT.cap   myop2
+6/4     4  4     4.71 |   28.7%   12.2%  122.5%   44.5%    9.9%    5.5%    1.7%
+7/3     4  4     4.67 |   77.2%   37.0%  212.3%  136.5%    9.6%    6.9%    1.9%
+8/2     4  4     4.59 |  139.6%   67.9%  248.1%  211.3%    8.9%    7.5%    2.4%
+
+Done in 22.5 min.

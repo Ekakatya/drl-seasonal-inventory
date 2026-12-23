@@ -1,0 +1,9 @@
+# Exact solver, heuristics, simulation (parts A-D, the notebook)
+numpy>=1.24
+matplotlib>=3.7
+jupyter
+
+# Learning agents (part E). Versions we used: torch 2.16 (CPU), gymnasium 1.4.0, stable-baselines3 2.9.2
+gymnasium>=0.29
+stable-baselines3>=2.3
+torch>=2.1
