@@ -9,8 +9,8 @@ for lams,p,l in settings:
     if l>=4: continue        # l = 4 is already in results/B_seasonal_gaps_l4.txt
     s=Season([float(x) for x in lams.split(',')],p,l); opt=s.average_cost()
     gap=lambda a: 100*(s.average_cost(a)/opt-1)
-    caps=(6,7,8,9,10,12,Q_MAX)
-    lt=min(gap(base_stock_actions(s,seasonal_levels(s,z,True),cap=c)) for z in (-.5,-.25,0,.25,.5,.75,1,1.5) for c in caps)
+    caps=(3,4,5,6,7,8,9,10,12,Q_MAX)
+    lt=min(gap(base_stock_actions(s,seasonal_levels(s,z,True),cap=c)) for z in np.arange(-1,2.01,.125) for c in caps)
     mean=sum(s.lams)/s.K
     one=min(gap(base_stock_actions(s,[S]*s.K,cap=c)) for S in range(int(mean*(l+1))-4,int(mean*(l+1))+17) for c in (3,4,5,6,7,8,9,10,12,Q_MAX))
     row=dict(lams=lams,p=p,l=l,optimum=opt,LT_capped=lt,myopic2=gap(myopic_actions(s,2)),one_level_capped=one)
